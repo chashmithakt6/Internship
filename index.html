@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PawNest - Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background:#fffafc;
+}
+
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:linear-gradient(to right,#a83dff,#ff4e50);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    text-decoration:underline;
+}
+
+.login{
+    background:white;
+    color:#a83dff;
+    padding:8px 18px;
+    border-radius:20px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+.hero{
+    height:90vh;
+    background:url("assets/milli-2l0CWTpcChI-unsplash.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+}
+
+.hero-content{
+    position:relative;
+    z-index:1;
+    animation:fadeIn 2s ease;
+}
+
+.hero h1{
+    font-size:55px;
+    animation:float 3s infinite ease-in-out;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.hero button{
+    padding:12px 30px;
+    margin-top:15px;
+    border:none;
+    border-radius:30px;
+    background:#ff4e50;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    transform:scale(1.1);
+}
+
+/* ===== FEATURES SECTION ===== */
+.section{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.section h2{
+    color:#a83dff;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:280px;
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.1);
+    transition:0.5s;
+    transform-style:preserve-3d;
+}
+
+.card:hover{
+    transform:rotateY(10deg) scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.card h3{
+    margin-top:15px;
+    color:#ff4e50;
+}
+
+/* ===== ABOUT PREVIEW ===== */
+.about-preview{
+    background:linear-gradient(to right,#fbc2eb,#a6c1ee);
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#222;
+    color:white;
+    padding:40px 20px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+
+.footer-box{
+    width:220px;
+    margin:15px;
+}
+
+.footer-box h4{
+    margin-bottom:15px;
+    color:#ff4e50;
+}
+
+.footer-box a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin-bottom:8px;
+    font-size:14px;
+}
+
+.footer-box a:hover{
+    text-decoration:underline;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="logo">🐾 PawNest</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+<a href="signin.html" class="login">Login</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-content">
+<h1>PawNest</h1>
+<p>Where Every Paw Finds a Loving Home 💕</p>
+<a href="services.html"><button>Explore Services</button></a>
+</div>
+</div>
+
+
+<!-- ABOUT PREVIEW -->
+<div class="about-preview">
+<h2>Why Choose PawNest?</h2>
+<p>Certified vets, safe shelter, 24/7 rescue support and loving adoption process.</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+<h4>PawNest</h4>
+<p>Rescue. Care. Love. Adopt.</p>
+</div>
+
+<div class="footer-box">
+<h4>Quick Links</h4>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+<a href="signin.html">Login</a>
+</div>
+
+<div class="footer-box">
+<h4>Services</h4>
+<a href="adoption.html">Adoption</a>
+<a href="grooming.html">Grooming</a>
+<a href="training.html">Training</a>
+<a href="vaccination.html">Vaccination</a>
+</div>
+
+<div class="footer-box">
+<h4>Contact</h4>
+<p>Sullia, Karnataka</p>
+<p>+91 9876543210</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 PawNest Animal Care | All Rights Reserved
+</div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vaccination - PawNest</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+/* ===== DARK 3D BACKGROUND ===== */
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    text-align:center;
+    background:linear-gradient(135deg,#1a0026,#000000);
+    color:white;
+    overflow-x:hidden;
+    perspective:1000px;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:linear-gradient(to right,#a83dff,#ff4e50);
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:white;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+    margin:0;
+    padding:0;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.login{
+    background:white;
+    color:#a83dff;
+    padding:8px 20px;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.login:hover{
+    background:black;
+    color:white;
+}
+
+/* ===== FLOATING PAWS ===== */
+.paw{
+    position:fixed;
+    font-size:35px;
+    opacity:0.15;
+    animation: floatPaw 15s linear infinite;
+}
+
+.paw:nth-child(1){ left:10%; animation-delay:0s; }
+.paw:nth-child(2){ left:40%; animation-delay:5s; }
+.paw:nth-child(3){ left:70%; animation-delay:9s; }
+
+@keyframes floatPaw{
+    0%{ transform:translateY(100vh) rotate(0deg); }
+    100%{ transform:translateY(-100vh) rotate(360deg); }
+}
+
+/* ===== GLASS 3D CARD ===== */
+.container{
+    max-width:900px;
+    margin:80px auto;
+    padding:40px;
+    background:rgba(255,255,255,0.08);
+    border-radius:25px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.6);
+    transform-style:preserve-3d;
+    transition:0.5s;
+}
+
+.container:hover{
+    transform:rotateY(5deg) rotateX(5deg);
+}
+
+/* ===== HEADINGS ===== */
+h1{
+    font-size:42px;
+    margin-bottom:20px;
+    text-shadow:0 0 15px #ff4e50;
+}
+
+h3{
+    margin-top:35px;
+    color:#ff8c42;
+}
+
+/* ===== TEXT ===== */
+p, ul{
+    font-size:18px;
+    line-height:1.8;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+/* ===== IMAGE ===== */
+.container img{
+    width:450px;
+    max-width:100%;
+    border-radius:20px;
+    margin:25px 0;
+    box-shadow:0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* ===== BUTTON ===== */
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 30px;
+    background:#ff4e50;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.4s;
+}
+
+.btn:hover{
+    background:white;
+    color:#ff4e50;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#000;
+    padding:40px 20px;
+    margin-top:60px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+
+.footer-box{
+    width:220px;
+    margin:15px;
+}
+
+.footer-box h4{
+    color:#ff4e50;
+}
+
+.footer-box a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin-bottom:8px;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+    }
+    h1{font-size:28px;}
+    p, ul{font-size:15px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<div class="logo">🐾 PawNest</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+<a href="signin.html" class="login">Login</a>
+</nav>
+
+<!-- Floating Paws -->
+<div class="paw">🐾</div>
+<div class="paw">🐾</div>
+<div class="paw">🐾</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+<h1>Pet Vaccination & Health Care</h1>
+
+<img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e">
+
+<p>
+At PawNest, we ensure your pets receive timely vaccinations to protect them
+from serious and life-threatening diseases. Regular vaccination is essential
+for a long and healthy life.
+</p>
+
+<h3>Vaccines We Provide:</h3>
+
+<ul>
+<li>1. Rabies Vaccination</li>
+<li>2. Parvovirus Protection</li>
+<li>3. Distemper Vaccine</li>
+<li>4. Hepatitis Vaccine</li>
+<li>5. Booster Doses</li>
+<li>6. Annual Health Checkups</li>
+</ul>
+
+<h3>Why Vaccination is Important?</h3>
+<p>
+Vaccinations strengthen your pet’s immune system and prevent the spread
+of infectious diseases. It also ensures safety for your family and other animals.
+</p>
+
+<h3>Our Care Process:</h3>
+<p>
+• Complete health examination before vaccination<br>
+• Safe and hygienic injection process<br>
+• Post-vaccination monitoring<br>
+• Reminder system for next dose
+</p>
+
+<a href="index.html" class="btn">Back to Home</a>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+<h4>PawNest</h4>
+<p>Rescue. Care. Love. Adopt.</p>
+</div>
+
+<div class="footer-box">
+<h4>Quick Links</h4>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</div>
+
+<div class="footer-box">
+<h4>Services</h4>
+<a href="adoption.html">Adoption</a>
+<a href="grooming.html">Grooming</a>
+<a href="training.html">Training</a>
+<a href="vaccination.html">Vaccination</a>
+</div>
+
+<div class="footer-box">
+<h4>Contact</h4>
+<p>Sullia, Karnataka</p>
+<p>+91 9876543210</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 PawNest Animal Care | All Rights Reserved
+</div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+}
+
+
+/* Navigation */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:#111;
+}
+
+nav .logo{
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    background:url("https://images.unsplash.com/photo-1492724441997-5dc865305da7") no-repeat center;
+    background-size:cover;
+    color:white;
+    text-align:center;
+    padding-top:200px;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#ff4d6d;
+    color:white;
+    text-decoration:none;
+    margin-top:20px;
+}
+
+/* Sections */
+.section{
+    padding:60px;
+    text-align:center;
+}
+
+.service-box{
+    border:1px solid #ddd;
+    padding:20px;
+    margin:20px;
+    display:inline-block;
+    width:250px;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
